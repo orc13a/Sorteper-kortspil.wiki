@@ -1,0 +1,1 @@
+# User manual (Sorteper, Spil regler)
