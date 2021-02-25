@@ -10,7 +10,7 @@ Sorteper kan ikke parres, og når en deltager i løbet af spillet får parret al
 - Antal Spillere:<br>
 3 eller flere
 Spilletid: Et hurtigt spil kort
-Antal Kort: 51 – Fjern Spar knægt
+Antal Kort: 25
 
 - Kortværdi:<br>
 Har ingen betydning i dette spil, undtagen klør knægt, som er Sorteper.
