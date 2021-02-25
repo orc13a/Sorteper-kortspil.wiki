@@ -1,4 +1,4 @@
-## DLCS
+Her er hvad vores DLC's til Sorteper er i forhold til det normale Sorteper.
 
 ## Overwatch DLC
 
