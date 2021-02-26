@@ -13,7 +13,7 @@ Færst kig på hvad Processing siger nede i bunden af vinduet.
 ## No library found for processing.sound
 Så skal du inde i processing i toppen klikke:
 
-Sketch - >Import library -> Add library
+Sketch -> Import library -> Add library
 
 Når `Add library` vinduet kommer op, så søger du efter `Sound` og klikker på den der hedder `Sound | ...`.
 Så kan du klikke på `install` som er nede i bunden til højre.
